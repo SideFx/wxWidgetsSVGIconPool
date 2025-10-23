@@ -17,6 +17,7 @@ public:
                                   wxDefaultPosition, wxDefaultSize);
         frame->SetBackgroundColour(wxColor(* wxWHITE));
         frame->SetIcon(wxICON(sample));
+        frame->Center(wxBOTH);
         // ReSharper disable once CppDFAMemoryLeak
         auto* grid = new wxGridSizer(8, 24, 48);
         std::vector<std::string> iconList = IconPool::getIconNamesAll();
